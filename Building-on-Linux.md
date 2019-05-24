@@ -17,6 +17,3 @@ cmake -DCMAKE_BUILD_TYPE=<Build Type: Release or Debug> ..
 make
 ```
 See the additional CMake options page for extra options.
-
-## TODO's
-- [ ] Need to add support for different platforms (i.e. Desktop, Android, etc.)
