@@ -1,0 +1,1 @@
+&copy; NerdThings 2019. Ngine is released under the Apache-2.0 license.
