@@ -1,0 +1,1 @@
+The code conventions will be added after a rework.
