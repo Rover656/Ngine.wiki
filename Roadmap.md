@@ -1,3 +1,5 @@
+**The roadmap is currently on hold as PR #15 is currently being worked on, following this we will reassess this**
+
 ## Q3 2019
 - Redo UI engine using canvases
 - Type register, keeping track of all entity types, scene types etc.
