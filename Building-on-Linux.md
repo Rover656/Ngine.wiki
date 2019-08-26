@@ -2,7 +2,14 @@
 This has not been thoroughly tested and so this is a broad guideline. Currently Linux builds are known to compile, but no builds have actually been tested officially.
 
 ## Building with CMake
-To build, first ensure that your environment has full C++ 17 support, as Ngine requires C++ 17 standards.
+To build, first ensure that your environment has full C++ 17 support by running the following commands, as Ngine requires C++ 17 standards.
+
+```
+sudo apt-get update
+sudo apt-get install build-essential g++-8 xorg-dev libglu1-mesa-dev
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-8 90
+```
+
 Secondly, ensure that the required libraries are installed by running:
 
 ```
