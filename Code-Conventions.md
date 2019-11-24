@@ -1,30 +1,33 @@
 ## Naming Convention
-All methods must be named in `UpperCamelCase`.
+Private struct and class fields must have the `m_` prefix and be in `lowerCamelCase`.
 
-Private struct and class members must have an `_` prefix and be in `UpperCamelCase`.
+Private struct and class methods must have the `_` prefix and be in `lowerCamelCase`.
 
-Public struct and class members must be named in `UpperCamelCase`.
+Public struct and class fields and methods must be named in `UpperCamelCase`.
 
-All enums must be prefixed with `E` and be in `UpperCamelCase`.
-
-All structs must be prefixed with `T` and be in `UpperCamelCase`.
+All struct, enum and class names must be be in `UpperCamelCase`.
 
 All local variables must be in `lowerCamelCase`.
 
-All parameters must have an `_` suffix and be in `lowerCamelCase`.
+All parameters must have the `_` suffix and be in `lowerCamelCase`.
 
-All namespaces are based on paths and are under `NerdThings::Ngine`.
-
-File names for code will **NOT** have any prefixes, so for example the struct TSound will be declared in the Sound.h file.
-
-**NOTE: Prefixes and suffixes are subject to change**
+All namespaces are based on paths and are prefixed with `NerdThings::Ngine`.
 
 # Commenting Styles
 Single line comments must have a space following the `//`.
-
 Multi-line comments must have an `*` followed by a space before each line of text. E.g
 ```
 /*
  * This is a multi-line comment
  */
+```
+If you are commenting anything outside a function body, it must be doxygen compatible. E.g
+```
+/**
+ * This function does stuff
+ *
+ * @param paramA_ The first parameter.
+ * @return The answer.
+ */
+std::string getTheAnswer(int paramA_);
 ```
