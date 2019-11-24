@@ -1,5 +1,5 @@
 # Building Ngine on Linux (WIP)
-This has not been thoroughly tested and so this is a broad guideline. Currently Linux builds are known to compile, but no builds have actually been tested officially.
+This has not been properly reviewed since the removal of std::filesystem. The requirements here are greater than that you require. This will be updated once the features/old-todos branch is merged.
 
 ## Building with CMake
 To build, first ensure that your environment has full C++ 17 support by running the following commands, as Ngine requires C++ 17 standards. On Linux, Ngine must be built using GCC-8 or later, other compilers such as clang are currently untested.
